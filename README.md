@@ -2,6 +2,11 @@
 
 A lightweight Python backend that cleans and searches job listings, with a focus on fresher-friendly opportunities. Built using **Python, FastAPI, and JSON**.
 
+## Live Demo
+
+- **Live API:** https://beep-job-feed-api.onrender.com
+- **API Documentation:** https://beep-job-feed-api.onrender.com/docs
+
 ## Features
 
 - Normalizes city names and handles common aliases (e.g. Bangalore → Bengaluru).
@@ -23,7 +28,7 @@ A lightweight Python backend that cleans and searches job listings, with a focus
 ## Project Structure
 
 ```text
-job-feed-starter/
+beep-engineering-task/
 ├── api.py
 ├── data/
 │   └── jobs.json
@@ -43,7 +48,7 @@ job-feed-starter/
 
 ```bash
 git clone https://github.com/pranathivanga/beep-engineering-task.git
-cd job-feed-starter
+cd beep-engineering-task
 ```
 
 ### 2. Install dependencies
@@ -52,7 +57,7 @@ cd job-feed-starter
 python -m pip install -r requirements.txt
 ```
 
-### 3. Run the API
+### 3. Run the API locally
 
 ```bash
 python -m uvicorn api:app --reload

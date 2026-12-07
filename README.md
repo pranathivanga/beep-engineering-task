@@ -42,7 +42,7 @@ job-feed-starter/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/pranathivanga/beep-engineering-task.git
 cd job-feed-starter
 ```
 
